@@ -1,6 +1,6 @@
 # F-Zero
 
-A [Game Companion](https://github.com/game-companion/game-companion) for F-Zero (Super Nintendo). The course, the other machines, your rank, lap, speed and power. Touch the map for the close view.
+A [Game Companion](https://github.com/Game-Companion/game-companion) for F-Zero (Super Nintendo). The course, the other machines, your rank, lap, speed and power. Touch the map for the close view.
 
 ## Use it
 
