@@ -4,7 +4,7 @@ A [Game Companion](https://game-companion.github.io/) for F-Zero (Super Nintendo
 
 ## Use it
 
-Download [`f-zero.companion`](https://github.com/Game-Companion/f-zero/releases/latest/download/f-zero.companion) and put it in the folder of your game, then start the game in an emulator that shows companions, such as [OmniRetro](https://neolao.github.io/OmniRetro/) 0.26.0 or later.
+Download [`f-zero.companion`](https://github.com/Game-Companion/f-zero/releases/latest/download/f-zero.companion) and put it in the folder of your game, then start the game in an emulator that shows companions, such as [OmniRetro](https://omniretro.github.io/) 0.26.0 or later.
 
 Tried with the Europe version on a phone. The other versions listed in `companion.json` have not been tried.
 
