@@ -1,6 +1,8 @@
 {
   "api": 1,
   "name": "F-Zero",
+  "version": "1.0.1",
+  "updates": "https://github.com/Game-Companion/f-zero",
   "author": "neolao",
   "license": "MIT",
   "credits": "Addresses from vinchinzu/retro_rl (MIT, https://github.com/vinchinzu/retro_rl), the F-Zero RAM Map of SnesLab (CC BY 4.0, https://www.sneslab.net/wiki/F-Zero_RAM_Map), the F-Zero notes of smkdan (https://smkdan.eludevisibility.org/fzero.html), and camcinel/f-zero-shot (https://github.com/camcinel/f-zero-shot) for the rank",
